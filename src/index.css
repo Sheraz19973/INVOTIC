@@ -51,3 +51,39 @@
 html {
   scroll-behavior: smooth;
 }
+
+/* ---- Animations without a JS library (see src/lib/motion.tsx) ---- */
+@keyframes m-in {
+  from {
+    opacity: var(--m-o, 1);
+    transform: translate(var(--m-x, 0), var(--m-y, 0)) scale(var(--m-s, 1));
+  }
+}
+.m-in,
+[data-rv][data-in] {
+  animation: m-in var(--m-d, 0.6s) cubic-bezier(0.22, 1, 0.36, 1) var(--m-delay, 0s) both;
+}
+/* Only hide scroll-in parts once the page script is known to run (index.html adds .rv-on). */
+html.rv-on [data-rv]:not([data-in]) {
+  opacity: var(--m-o, 1);
+  transform: translate(var(--m-x, 0), var(--m-y, 0)) scale(var(--m-s, 1));
+}
+@keyframes m-loop {
+  0%, 100% { transform: translateY(var(--l-y0, 0)) scale(var(--l-s0, 1)); }
+  50% { transform: translateY(var(--l-y1, 0)) scale(var(--l-s1, 1)); }
+}
+@keyframes m-loop-o {
+  0%, 100% { transform: translateY(var(--l-y0, 0)) scale(var(--l-s0, 1)); opacity: var(--l-o0, 1); }
+  50% { transform: translateY(var(--l-y1, 0)) scale(var(--l-s1, 1)); opacity: var(--l-o1, 1); }
+}
+.m-loop { animation: m-loop var(--l-d, 6s) ease-in-out var(--l-delay, 0s) infinite; }
+.m-loop.m-loop-o { animation-name: m-loop-o; }
+.m-h, .m-t { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease; }
+.m-h:hover { transform: translateY(var(--h-y, 0)) scale(var(--h-s, 1)); }
+.m-hsh:hover { box-shadow: var(--h-sh); }
+.m-hbc:hover { border-color: var(--h-bc); }
+.m-t:active { transform: scale(var(--t-s, 1)); }
+@media (prefers-reduced-motion: reduce) {
+  .m-in, [data-rv], [data-rv][data-in], .m-loop { animation: none !important; }
+  html.rv-on [data-rv]:not([data-in]) { opacity: 1; transform: none; }
+}
