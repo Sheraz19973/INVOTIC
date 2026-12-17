@@ -83,8 +83,8 @@ export default function Navbar() {
         {/* Mobile Toggle */}
         <button
           className="lg:hidden text-white p-2"
-          onClick={() => setIsOpen(true)}
-          aria-label="Open menu"
+          onClick={() => setIsOpen((o) => !o)}
+          aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}
         >
           <Menu size={24} />

@@ -73,7 +73,8 @@ export default function Services() {
           </motion.h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {/* Flex + centred rows: with 5 cards the last row sits in the middle instead of leaving an empty slot. */}
+        <div className="flex flex-wrap justify-center gap-8">
           {services.map((service, index) => (
             <motion.div
               key={index}
@@ -81,7 +82,7 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="group relative immersive-card immersive-card-hover p-8 rounded-xl overflow-hidden"
+              className="group relative immersive-card immersive-card-hover p-8 rounded-xl overflow-hidden w-full md:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)]"
             >
               <div className="relative z-10">
                 <div className={`text-xs font-bold uppercase tracking-widest mb-4 ${
