@@ -16,12 +16,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#050505" />
 
-    <!-- Fonts: connect early so text renders sooner -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Fonts load without blocking the first paint (text shows in a system font, then swaps) -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Outfit:wght@600..800&family=JetBrains+Mono:wght@400..500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Outfit:wght@600..800&family=JetBrains+Mono:wght@400..500&display=swap" /></noscript>
+    <!-- Fonts: served from this site; the hero fonts are preloaded so text does not jump when they arrive -->
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>document.documentElement.classList.add('rv-on')</script>
 
     <!-- Open Graph / Facebook -->
