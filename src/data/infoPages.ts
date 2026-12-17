@@ -60,10 +60,10 @@ export const infoPages: InfoPageMeta[] = [
     title: "Privacy Policy",
     seoTitle: "Privacy Policy | INVOTIC",
     seoDescription:
-      "What information INVOTIC collects through invotic.com, its subdomains, the InvoDub software and our services, how we use it, and your rights.",
+      "What information INVOTIC collects through invotic.com, its subdomains, InvoDub and our other software and services, how we use it, and your rights.",
     updated: "2026-12-17",
     intro:
-      "This policy explains what information INVOTIC collects through invotic.com, its subdomains, the InvoDub software and our services, and how we use it.",
+      "This policy explains what information INVOTIC collects through invotic.com, its subdomains, InvoDub and our other software (InvoPost, InvoMirror, InvoSpeak) and our services, and how we use it.",
     sections: [
       {
         heading: "1. Information we collect",
@@ -143,12 +143,13 @@ export const infoPages: InfoPageMeta[] = [
       "The terms for using invotic.com, its subdomains and INVOTIC software, tools and services, including InvoDub licenses, payments and acceptable use.",
     updated: "2026-12-17",
     intro:
-      "These terms apply to invotic.com, its subdomains (including invodub.invotic.com) and the software, tools and services offered by INVOTIC (“INVOTIC”, “we”, “us”). INVOTIC is run by Sheraz Khan from Peshawar, Pakistan. By using our website, software or services, you agree to these terms.",
+      "These terms apply to invotic.com, its subdomains (including invodub.invotic.com, invopost.invotic.com, invomirror.invotic.com and invospeak.invotic.com) and the software, tools and services offered by INVOTIC (“INVOTIC”, “we”, “us”). INVOTIC is run by Sheraz Khan from Peshawar, Pakistan. By using our website, software or services, you agree to these terms.",
     sections: [
       {
         heading: "1. What we offer",
         body: [
           "InvoDub: Windows software that dubs videos into 29 languages. It comes with a 3-day free trial with all features. After the trial, a paid license is needed.",
+          "Other INVOTIC software: InvoPost, InvoMirror, InvoSpeak and future tools. Each product’s price and plan are shown on its own website before you pay.",
           "Free tools: calculators, generators and other tools on invotic.com/tools, offered free and as-is.",
           "Services for YouTube creators: channel recovery, content production, channel management, client hunting and related work. Each service is quoted separately before work starts.",
         ],
@@ -168,6 +169,7 @@ export const infoPages: InfoPageMeta[] = [
           "After payment, we activate your license using the Machine ID shown in the app. One license works on one computer for the period you paid for.",
           "The license ends at the end of the paid period unless you renew it. We do not renew or charge you automatically.",
           "You may not resell, share, copy, reverse-engineer or remove the licensing of the software.",
+          "The same license rules apply to our other paid software, such as InvoMirror and InvoSpeak.",
         ],
       },
       {
@@ -234,10 +236,10 @@ export const infoPages: InfoPageMeta[] = [
     title: "Refund Policy",
     seoTitle: "Refund Policy | INVOTIC",
     seoDescription:
-      "When INVOTIC refunds InvoDub licenses and services, how to ask for a refund, and how approved refunds are paid.",
+      "When INVOTIC refunds InvoDub and other software licenses and services, how to ask for a refund, and how approved refunds are paid.",
     updated: "2026-12-17",
     intro:
-      "This policy explains when INVOTIC gives refunds for InvoDub licenses and for our services, and how to ask for one.",
+      "This policy explains when INVOTIC gives refunds for InvoDub and our other software licenses (InvoPost, InvoMirror, InvoSpeak) and for our services, and how to ask for one.",
     sections: [
       {
         heading: "1. Try before you buy",
@@ -251,6 +253,7 @@ export const infoPages: InfoPageMeta[] = [
           "Because the trial lets you test everything first, license payments are generally not refundable once the license has been activated.",
           "If InvoDub does not work on your computer and our support team cannot fix it within 7 days of your purchase, we will give you a full refund.",
           "If you were charged twice for the same license, or paid but we could not activate your license, we will refund the extra or unused payment in full.",
+          "The same rules apply to licenses for our other paid software, such as InvoMirror and InvoSpeak.",
         ],
       },
       {
