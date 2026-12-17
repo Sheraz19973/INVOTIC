@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock, CalendarDays, Tag } from 'lucide-react';
 import { posts as allPosts, categories, formatDate, type BlogPost } from '../data/blog';

@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { Shield, FileVideo, Users, Target, ShoppingBag, ArrowRight } from 'lucide-react';
 
 const whatsappNumber = '923484166937';

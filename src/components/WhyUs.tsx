@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { Target, Youtube, ShoppingCart, ShieldCheck } from 'lucide-react';
 
 const stats = [

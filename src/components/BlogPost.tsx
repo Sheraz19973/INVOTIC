@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import {
   ArrowLeft,
   ArrowRight,

@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import type { ComponentType } from 'react';
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { ArrowLeft, MessageCircle } from 'lucide-react';
 import { getTool } from '../data/tools';
 import { usePageSeo } from '../hooks/usePageSeo';

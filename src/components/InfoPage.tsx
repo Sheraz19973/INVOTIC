@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { ArrowLeft, CalendarDays } from 'lucide-react';
 import { getInfoPage } from '../data/infoPages';
 import { usePageSeo } from '../hooks/usePageSeo';

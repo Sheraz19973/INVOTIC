@@ -1,4 +1,4 @@
-import { motion } from 'motion/react';
+import { motion } from '../lib/motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Wrench } from 'lucide-react';
 import { tools } from '../data/tools';

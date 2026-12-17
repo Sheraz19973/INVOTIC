@@ -1,5 +1,5 @@
 import { useState, FormEvent } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from '../lib/motion';
 import { Mail, MessageCircle, Facebook, Twitter, Smartphone, Send, CheckCircle2 } from 'lucide-react';
 
 export default function Contact({ asPage = false }: { asPage?: boolean }) {
