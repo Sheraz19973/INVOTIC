@@ -315,7 +315,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Is Meta Muse Safe to Use?' },
       {
         type: 'p',
-        text: 'Meta describes a layered security design. A second agent called Sentinel runs alongside Muse, and nothing the agent does reaches the internet unless Sentinel approves it. Meta also says it will not share conversation content or virtual-machine data with its advertising systems, and users can opt out of having their interactions used for training.',
+        text: 'Meta describes a layered security design. A second agent called Sentinel runs alongside Muse, and nothing the agent does reaches the internet unless Sentinel approves it. Meta also says it will not share conversation content or virtual-machine data with its advertising systems, and users can opt out of having their interactions used to improve its AI models.',
       },
       {
         type: 'p',
@@ -910,7 +910,7 @@ export const posts: BlogPost[] = [
           'Add an original layer to every new Short: face-camera commentary, analytical breakdowns, original storytelling around a clip \u2014 not a voice-over that just describes what viewers can already see.',
           'Stop bulk-template pipelines. Clips produced by applying the same template to dozens of uploads are explicitly called out as insufficient. Each Short needs its own angle.',
           'If you want to share other creators\u2019 videos, use the Posts tab instead of re-uploading \u2014 it sends viewers to the original and keeps your channel\u2019s originality signal clean.',
-          'Track your Shorts reach weekly from your analytics: with no Studio warning for reduced reach, impression and view-source data is your only early signal, and it is also the evidence the system is re-evaluating you once you change course.',
+          'Track your Shorts reach weekly from your analytics: with no Studio warning for reduced reach, impression and view-source data is your only early signal, and it is also the evidence the system is re-evaluating you once you change direction.',
         ],
       },
       {
