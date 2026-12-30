@@ -32,9 +32,19 @@
   </url>
   <url>
     <loc>https://invotic.com/blog/urdu-to-english-voice-translator-chrome-extension</loc>
-<loc>https://invotic.com/blog/muse-ai-invite-code-1-billion-free-tokens</loc>
-<loc>https://invotic.com/blog/amazon-video-downloader-chrome-extension</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invotic.com/blog/muse-ai-invite-code-1-billion-free-tokens</loc>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invotic.com/blog/amazon-video-downloader-chrome-extension</loc>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -70,8 +80,13 @@
   </url>
   <url>
     <loc>https://invotic.com/tools/speak-translate</loc>
-<loc>https://invotic.com/tools/amazon-video-downloader</loc>
     <lastmod>2026-09-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://invotic.com/tools/amazon-video-downloader</loc>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
