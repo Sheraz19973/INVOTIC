@@ -42,7 +42,23 @@ function prerenderPages(): PrerenderPage[] {
     pages.push({path: `/${p.slug}`, file: `${p.slug}.html`, title: p.seoTitle, description: p.seoDescription});
   }
   for (const t of tools) {
-    pages.push({path: `/tools/${t.slug}`, file: `tools/${t.slug}.html`, title: t.seoTitle, description: t.seoDescription});
+    pages.push({
+      path: `/tools/${t.slug}`,
+      file: `tools/${t.slug}.html`,
+      title: t.seoTitle,
+      description: t.seoDescription,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: t.name,
+        url: `${SITE_URL}/tools/${t.slug}`,
+        description: t.seoDescription,
+        applicationCategory: ['speak-translate', 'amazon-video-downloader'].includes(t.slug) ? 'BrowserApplication' : 'UtilitiesApplication',
+        operatingSystem: ['speak-translate', 'amazon-video-downloader'].includes(t.slug) ? 'Google Chrome' : 'Web browser',
+        offers: {'@type': 'Offer', price: '0', priceCurrency: 'USD'},
+        publisher: {'@type': 'Organization', name: 'INVOTIC', url: SITE_URL},
+      },
+    });
   }
   for (const p of products) {
     const d = p.detail;
