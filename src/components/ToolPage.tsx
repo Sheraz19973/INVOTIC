@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import type { ComponentType } from 'react';
 import { motion } from '../lib/motion';
@@ -6,6 +5,8 @@ import { ArrowLeft, MessageCircle } from 'lucide-react';
 import { getTool } from '../data/tools';
 import { usePageSeo } from '../hooks/usePageSeo';
 import NotFound from './NotFound';
+import ToolGuide from './ToolGuide';
+import { toolGuides } from '../data/toolGuides';
 import RevenueCalculator from './tools/RevenueCalculator';
 import MonetizationCalculator from './tools/MonetizationCalculator';
 import CpmByNiche from './tools/CpmByNiche';
@@ -34,29 +35,6 @@ export default function ToolPage() {
     tool ? tool.seoDescription : 'Free tools for YouTube creators.',
     `/tools/${slug ?? ''}`
   );
-
-  // Inject SoftwareApplication JSON-LD for rich results.
-  useEffect(() => {
-    if (!tool) return;
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.id = 'tool-jsonld';
-    script.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      name: tool.name,
-      applicationCategory: 'UtilitiesApplication',
-      operatingSystem: 'Web',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      url: `https://invotic.com/tools/${tool.slug}`,
-      description: tool.seoDescription,
-      author: { '@type': 'Organization', name: 'INVOTIC', url: 'https://invotic.com' },
-    });
-    document.head.appendChild(script);
-    return () => {
-      document.getElementById('tool-jsonld')?.remove();
-    };
-  }, [tool]);
 
   if (!tool) return <NotFound />;
   const Tool = toolComponents[tool.slug];
@@ -104,6 +82,8 @@ export default function ToolPage() {
         >
           <Tool />
         </motion.div>
+
+        {toolGuides[tool.slug] && <ToolGuide guide={toolGuides[tool.slug]} />}
 
         {/* CTA */}
         <div className="mt-12 rounded-2xl border border-white/10 bg-gradient-to-br from-brand-red/10 to-transparent p-8 text-center">
