@@ -35,11 +35,11 @@ export const tools: ToolMeta[] = [
     name: 'YouTube Monetization Calculator',
     tagline: 'How far are you from YPP?',
     description:
-      'Track your progress toward the YouTube Partner Program — 1,000 subscribers and 4,000 watch hours — and see roughly how long it could take at your current pace.',
+      'Track your progress toward the YouTube Partner Program under today’s rules or the new 1 February 2027 rules (8,000 watch hours or 20M Shorts views), and see roughly how long it could take.',
     icon: Gauge,
-    seoTitle: 'YouTube Monetization Calculator — Track Your YPP Progress | INVOTIC',
+    seoTitle: 'YouTube Monetization Calculator (2027 YPP Rules) | INVOTIC',
     seoDescription:
-      'Free YouTube monetization calculator. Check your progress toward 1,000 subscribers and 4,000 watch hours, and estimate time to monetization.',
+      'Free YouTube monetization calculator for today’s and the 1 Feb 2027 YPP rules: 1,000 subs plus 4,000 or 8,000 watch hours. Estimate your time to monetize.',
   },
   {
     slug: 'youtube-cpm-by-niche',

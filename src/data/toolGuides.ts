@@ -44,7 +44,7 @@ const countryTable = {
 const yppList = [
   'Today: 1,000 subscribers plus 4,000 public watch hours in the last 12 months, or 1,000 subscribers plus 10 million Shorts views in the last 90 days.',
   'From 1 February 2027, new applicants need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million Shorts views in the last 90 days. Channels already in the program keep their status.',
-  'From 1 February 2027, earning from the Shorts feed needs 10 million qualified Shorts views in the last 90 days, checked every month.',
+  'From 1 February 2027, to earn each month from the Shorts Creator Pool you must maintain 10 million qualified Shorts views over the last 90 days.',
   'The lower tier (500 subscribers, for fan funding and Shopping) does not change, but as of 30 Dec 2026 YouTube’s list of countries for it includes India and does not include Pakistan or Bangladesh.',
 ];
 
@@ -214,5 +214,69 @@ export const toolGuides: Record<string, ToolGuide> = {
     ],
     related: [...relatedTools.filter((t) => t.href !== '/tools/youtube-cpm-by-niche'), ...relatedGuides],
     sources: [SRC.airNiche, SRC.vidiqNiche, SRC.oneOf10, SRC.airCountry, SRC.diw, SRC.ytMetrics],
+  },
+  'youtube-monetization-calculator': {
+    checked: '30 December 2026',
+    sections: [
+      {
+        heading: 'YouTube Partner Program requirements: today and from 1 February 2027',
+        paragraphs: [
+          'YouTube is raising the bar for new channels. The current thresholds apply until 31 January 2027; from 1 February 2027 new applicants need twice the watch hours or twice the Shorts views. Pick the rules in the calculator that match when you expect to apply.',
+        ],
+        table: {
+          head: ['Requirement', 'Until 31 Jan 2027', 'From 1 Feb 2027'],
+          rows: [
+            ['Subscribers', '1,000', '1,000'],
+            ['Long-form path', '4,000 public watch hours in the last 12 months', '8,000 qualified watch hours in the last 365 days'],
+            ['Shorts path', '10 million Shorts views in the last 90 days', '20 million Shorts views in the last 90 days'],
+          ],
+        },
+        list: yppList,
+      },
+      {
+        heading: 'What this means if you are close to 4,000 hours',
+        paragraphs: [
+          'Channels already in the program keep their status, so the change only affects channels that are not yet accepted. If you already meet 1,000 subscribers and 4,000 public watch hours, you can apply while the current thresholds are in place. YouTube does not say how applications still under review on 1 February 2027 will be handled.',
+          'If you are far from 4,000 hours, plan for 8,000. At 1,000 watch hours a month, for example, the long-form path takes about 8 months instead of 4 (8,000 ÷ 1,000 against 4,000 ÷ 1,000).',
+        ],
+      },
+      {
+        heading: 'How the calculator works',
+        paragraphs: [
+          'Monthly watch hours are estimated as long videos per month × average views per video × average view duration in minutes ÷ 60. The calculator projects how many months you need to reach the subscriber and watch-hour thresholds at that pace and shows the slower of the two, because you need both.',
+          'It is an estimate. Real growth is uneven, and the watch-hour window is rolling, so hours from more than 12 months (or 365 days) ago drop out. Use your real numbers from YouTube Studio for the inputs.',
+        ],
+      },
+      {
+        heading: 'Meeting the numbers is not the only check',
+        paragraphs: [
+          'After you apply, YouTube reviews your channel against its monetization policies. YouTube’s monetization policies include rules on repetitious and reused content, so a channel can be turned down even when the numbers are met.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'How many watch hours do I need to monetize on YouTube in 2027?',
+        a: 'New applicants from 1 February 2027 need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million Shorts views in the last 90 days. Before that date the requirement is 4,000 public watch hours in 12 months or 10 million Shorts views in 90 days.',
+      },
+      {
+        q: 'Will my channel lose monetization because of the 2027 change?',
+        a: 'No. YouTube says that if you are already in the YouTube Partner Program, your status is not impacted. The higher thresholds apply to new applicants from 1 February 2027.',
+      },
+      {
+        q: 'Do Shorts views count toward the watch hours?',
+        a: 'No. Shorts views are a separate path: you qualify either with watch hours from long videos or with Shorts views in the last 90 days, plus 1,000 subscribers in both cases.',
+      },
+      {
+        q: 'Can channels in Pakistan use the 500-subscriber tier?',
+        a: 'As of 30 December 2026, YouTube’s list of countries for the expanded (500-subscriber) tier includes India but not Pakistan or Bangladesh. Pakistani channels follow the standard 1,000-subscriber requirements.',
+      },
+      {
+        q: 'How long does it take to get monetized?',
+        a: 'It depends on your pace. Enter your current subscribers, new subscribers per month, uploads, views and view duration in the calculator to see an estimate in months for the rules that apply on your application date.',
+      },
+    ],
+    related: [...relatedTools.filter((t) => t.href !== '/tools/youtube-monetization-calculator'), ...relatedGuides],
+    sources: [SRC.ytYpp, SRC.ytChanges, SRC.ytBlog2027, SRC.ytExpanded, SRC.ytShorts],
   },
 };
