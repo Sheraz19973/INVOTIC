@@ -8,6 +8,7 @@ import {infoPages} from './src/data/infoPages';
 import {tools} from './src/data/tools';
 import {pageSeo} from './src/data/pageSeo';
 import {products} from './src/data/products';
+import {earningsPages} from './src/data/earningsPages';
 
 const SITE_URL = 'https://invotic.com';
 
@@ -81,6 +82,29 @@ function prerenderPages(): PrerenderPage[] {
         offers: {'@type': 'Offer', price: d.price, priceCurrency: 'USD'},
         publisher: {'@type': 'Organization', name: 'INVOTIC', url: SITE_URL},
         ...(p.image ? {screenshot: SITE_URL + p.image.src} : {}),
+      },
+    });
+  }
+  for (const e of earningsPages) {
+    const url = `${SITE_URL}/youtube-earnings/${e.slug}`;
+    pages.push({
+      path: `/youtube-earnings/${e.slug}`,
+      file: `youtube-earnings/${e.slug}.html`,
+      title: e.seoTitle,
+      description: e.seoDescription,
+      type: 'article',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: e.h1,
+        description: e.seoDescription,
+        url,
+        mainEntityOfPage: url,
+        datePublished: '2027-01-01',
+        dateModified: '2027-01-01',
+        image: `${SITE_URL}/profile.jpg`,
+        author: {'@type': 'Person', name: 'Sheraz Khan', url: `${SITE_URL}/about`},
+        publisher: {'@type': 'Organization', name: 'INVOTIC', url: SITE_URL},
       },
     });
   }
