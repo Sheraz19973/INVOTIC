@@ -124,7 +124,7 @@ export const products: Product[] = [
       alt: 'InvoDub app: video preview with Urdu subtitles, translated lines per speaker and the timeline editor',
     },
     ogImage: '/products/invodub-og.jpg',
-    primary: { label: 'Start free trial', href: 'https://invodub.invotic.com/' },
+    primary: { label: 'Start free trial', href: 'https://invodub.com/' },
     page: '/products/invodub',
     featured: true,
     detail: {
@@ -191,7 +191,7 @@ export const products: Product[] = [
           amount: '3 days',
           unit: 'free',
           items: ['Every feature', 'All 29 languages', 'Install and start'],
-          cta: { label: 'Download', href: 'https://invodub.invotic.com/pricing.html' },
+          cta: { label: 'Download', href: 'https://invodub.com/pricing.html' },
         },
         {
           name: '6 months',

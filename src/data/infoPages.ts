@@ -143,7 +143,7 @@ export const infoPages: InfoPageMeta[] = [
       "The terms for using invotic.com, its subdomains and INVOTIC software, tools and services, including InvoDub licenses, payments and acceptable use.",
     updated: "2026-12-17",
     intro:
-      "These terms apply to invotic.com, its subdomains (including invodub.invotic.com, invopost.invotic.com, invomirror.invotic.com and invospeak.invotic.com) and the software, tools and services offered by INVOTIC (“INVOTIC”, “we”, “us”). INVOTIC is run by Sheraz Khan from Peshawar, Pakistan. By using our website, software or services, you agree to these terms.",
+      "These terms apply to invotic.com and invodub.com, their subdomains (including invopost.invotic.com, invomirror.invotic.com and invospeak.invotic.com) and the software, tools and services offered by INVOTIC (“INVOTIC”, “we”, “us”). INVOTIC is run by Sheraz Khan from Peshawar, Pakistan. By using our website, software or services, you agree to these terms.",
     sections: [
       {
         heading: "1. What we offer",
@@ -157,7 +157,7 @@ export const infoPages: InfoPageMeta[] = [
       {
         heading: "2. Prices and payment",
         body: [
-          "InvoDub costs US$25 for 6 months for one computer. The current price is always shown on invodub.invotic.com/pricing before you pay.",
+          "InvoDub costs US$25 for 6 months for one computer. The current price is always shown on invodub.com/pricing before you pay.",
           "Service prices are agreed with you in writing (by email or WhatsApp) before any work begins.",
           "We accept payment through Binance Pay and other methods we confirm with you before payment.",
           "All prices are in US dollars. Any fees charged by your payment provider or network are your responsibility.",
