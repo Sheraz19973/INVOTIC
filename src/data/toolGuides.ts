@@ -15,7 +15,7 @@ export interface ToolGuide {
   checked: string;
 }
 
-const SRC = {
+export const SRC = {
   ytMetrics: { label: 'YouTube Help — Revenue metrics: RPM, CPM and playback-based CPM', url: 'https://support.google.com/youtube/answer/9314357' },
   ytEarnings: { label: 'YouTube Help — YouTube partner earnings overview (55% Watch Page ad share)', url: 'https://support.google.com/youtube/answer/72902' },
   ytChanges: { label: 'YouTube Help — Changes to the YouTube Partner Program (from 1 Feb 2027)', url: 'https://support.google.com/youtube/answer/12843009' },
@@ -25,13 +25,13 @@ const SRC = {
   ytYpp: { label: 'YouTube Help — YouTube Partner Program overview and eligibility', url: 'https://support.google.com/youtube/answer/72851' },
   ytExpanded: { label: 'YouTube Help — Expanded YPP availability (500-subscriber tier)', url: 'https://support.google.com/youtube/answer/13429240' },
   airCountry: { label: 'AIR Media-Tech — YouTube CPM by country (June 2025, 3,000+ channels)', url: 'https://air.io/en/monetization/how-much-can-creators-make-with-adsense' },
-  diw: { label: 'Digital Information World — YouTube CPM rates by location (11 Aug 2025)', url: 'https://www.digitalinformationworld.com/2025/08/youtube-cpm-rates-in-2025-how-location.html' },
+  diw: { label: 'Digital Information World — YouTube CPM rates by location (11 Aug 2025; data: IsThisChannelMonetized, 2024 uploads)', url: 'https://www.digitalinformationworld.com/2025/08/youtube-cpm-rates-in-2025-how-location.html' },
   airNiche: { label: 'AIR Media-Tech — YouTube niches ranked by real RPM and CPM (updated 1 Jul 2026)', url: 'https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm' },
   vidiqNiche: { label: 'vidIQ — Most profitable YouTube niches (Apr 2026, reviewed 21 Dec 2026)', url: 'https://www.vidiq.com/blog/post/most-profitable-youtube-niches' },
   oneOf10: { label: '1of10 — YouTube CPM and RPM by niche, incl. Shorts RPM (27 Dec 2026)', url: 'https://www.1of10.com/blog/youtube-cpm-rpm-by-niche/' },
 };
 
-const countryTable = {
+export const countryTable = {
   head: ['Audience country', 'CPM — AIR (June 2025)', 'CPM — DIW (Aug 2025)'],
   rows: [
     ['United States', '$14.67', '$11.95'],
@@ -42,8 +42,8 @@ const countryTable = {
 };
 
 const yppList = [
-  'Today: 1,000 subscribers plus 4,000 public watch hours in the last 12 months, or 1,000 subscribers plus 10 million Shorts views in the last 90 days.',
-  'From 1 February 2027, new applicants need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million Shorts views in the last 90 days. Channels already in the program keep their status.',
+  'Until 31 January 2027: 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified Shorts views in the last 90 days.',
+  'From 1 February 2027, new applicants need 1,000 subscribers plus either 8,000 qualified watch hours in the last 365 days or 20 million qualified Shorts views in the last 90 days. Channels already in the program keep their status, but must accept the updated YPP terms in YouTube Studio by 31 January 2027 to keep fully monetizing.',
   'From 1 February 2027, to earn each month from the Shorts Creator Pool you must maintain 10 million qualified Shorts views over the last 90 days.',
   'The lower tier (500 subscribers, for fan funding and Shopping) does not change, but as of 30 Dec 2026 YouTube’s list of countries for it includes India and does not include Pakistan or Bangladesh.',
 ];
@@ -55,6 +55,7 @@ const relatedTools = [
   { label: 'YouTube Title Generator', href: '/tools/youtube-title-generator' },
 ];
 const relatedGuides = [
+  { label: 'YouTube earnings in Pakistan (per 1,000 views)', href: '/youtube-earnings/pakistan' },
   { label: 'YouTube automation mistakes to avoid', href: '/blog/youtube-automation-mistakes-to-avoid' },
   { label: 'YouTube Shorts original content update', href: '/blog/youtube-shorts-original-content-update-october-2026' },
   { label: 'AI script writer for YouTube videos', href: '/blog/ai-script-writer-for-youtube-videos' },
