@@ -20,6 +20,7 @@ const InfoPage = lazy(() => import('./components/InfoPage'));
 const NotFound = lazy(() => import('./components/NotFound'));
 const Products = lazy(() => import('./components/Products'));
 const ProductPage = lazy(() => import('./components/ProductPage'));
+const EarningsPage = lazy(() => import('./components/EarningsPage'));
 
 function PageLoader() {
   return (
@@ -85,6 +86,7 @@ export function AppShell() {
               <Route path="/tools/:slug" element={<ToolPage />} />
               <Route path="/products" element={<Products />} />
               <Route path="/products/:slug" element={<ProductPage />} />
+              <Route path="/youtube-earnings/:country" element={<EarningsPage />} />
               {/* Trust pages: /about, /contact, /privacy, /terms — unknown slugs show the 404 page */}
               <Route path="/:slug" element={<InfoPage />} />
               <Route path="*" element={<NotFound />} />
